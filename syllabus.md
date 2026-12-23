@@ -200,7 +200,7 @@ Per the division of assignment roles outlined above, your grade will not be base
      * \[60% to 65%\]   quiz average ..…... then your letter grade will be at least a C-  
      * \[55% to 60%\]   quiz average ..…... then your letter grade will be at least a D+  
      * \[50% to 55%\]   quiz average ..…... then your letter grade will be at least a D  
-     * \[45% to 50%\]   quiz average ..…... then your letter grade will be at least a D+ 
+     * \[45% to 50%\]   quiz average ..…... then your letter grade will be at least a D-
      * Less than 45% quiz average ..…... then there is no floor to your letter grade.
    * We will outline the scope for each quiz a week in advance. 
    * Every student who attempts a quiz and receives less than a 90% is eligible for one retake of that quiz. Please do not register for a retake if you earned more than an 90% on your first attempt. By the scheme described above, quiz averages above an 90% all earn the same final grade bracket. 
